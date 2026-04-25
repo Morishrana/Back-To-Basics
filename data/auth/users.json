@@ -1,0 +1,10 @@
+[
+  {
+    "id": "f173d2aaeb04b11feb8747eb",
+    "name": "Morish Rana",
+    "email": "ranamorish03@gmail.com",
+    "passwordHash": "fd0ebb3c6dd36b6dbffab99350a400cc$d3c4fa4573695f1af76716c9f6f7e848cbc7946dd5bc388ced79bba6bd419f11",
+    "isAdmin": true,
+    "createdAt": "2026-04-20T15:45:50.337Z"
+  }
+]
